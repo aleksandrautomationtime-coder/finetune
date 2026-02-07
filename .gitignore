@@ -1,0 +1,6 @@
+.env
+*.pyc
+__pycache__/
+dataset.jsonl
+dataset_edit.txt
+*.log
